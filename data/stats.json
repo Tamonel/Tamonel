@@ -1,21 +1,21 @@
 {
  "login": "Tamonel",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "memberSince": "2023-03-30",
- "commits": 223,
- "commitsOnGitHub": 128,
+ "commits": 219,
+ "commitsOnGitHub": 124,
  "commitsElsewhere": 95,
  "bySource": {
   "team": 178,
-  "personal": 45
+  "personal": 41
  },
  "elsewhereUpdated": "2026-11-17",
  "pullRequests": 20,
  "pullRequestsMerged": 20,
  "repositories": 20,
  "reposThisYear": 12,
- "activeDays": 41,
- "firstActive": "2025-12-09",
+ "activeDays": 40,
+ "firstActive": "2026-04-20",
  "bestDay": {
   "date": "2026-09-10",
   "count": 25
@@ -31,7 +31,7 @@
   ],
   [
    "Tue",
-   48
+   44
   ],
   [
    "Wed",
@@ -57,7 +57,7 @@
  "months": [
   {
    "month": "2025-12",
-   "count": 4
+   "count": 0
   },
   {
    "month": "2026-01",
@@ -110,12 +110,8 @@
  ],
  "days": [
   {
-   "date": "2025-12-08",
-   "count": 0
-  },
-  {
    "date": "2025-12-09",
-   "count": 4
+   "count": 0
   },
   {
    "date": "2025-12-10",
@@ -1572,37 +1568,41 @@
   {
    "date": "2026-12-08",
    "count": 0
+  },
+  {
+   "date": "2026-12-09",
+   "count": 0
   }
  ],
  "languages": [
   {
    "name": "TypeScript",
-   "pct": 66.9,
+   "pct": 68.6,
    "color": "#3178c6"
   },
   {
    "name": "PLpgSQL",
-   "pct": 15.7,
+   "pct": 16.1,
    "color": "#336790"
   },
   {
    "name": "Python",
-   "pct": 8.6,
+   "pct": 6.5,
    "color": "#3572A5"
   },
   {
    "name": "JavaScript",
-   "pct": 4.1,
+   "pct": 4.2,
    "color": "#f1e05a"
   },
   {
    "name": "CSS",
-   "pct": 3.3,
+   "pct": 3.4,
    "color": "#663399"
   },
   {
    "name": "HTML",
-   "pct": 1.4,
+   "pct": 1.1,
    "color": "#e34c26"
   },
   {
@@ -1634,9 +1634,9 @@
   }
  ],
  "lines": {
-  "added": 94758,
-  "removed": 11820,
-  "bulkSkipped": 13,
+  "added": 94601,
+  "removed": 11811,
+  "bulkSkipped": 12,
   "byMonth": {
    "2026-11": {
     "added": 43210,
@@ -1645,10 +1645,6 @@
    "2026-08": {
     "added": 7695,
     "removed": 921
-   },
-   "2025-12": {
-    "added": 157,
-    "removed": 9
    },
    "2026-10": {
     "added": 20255,

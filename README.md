@@ -7,7 +7,7 @@
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/cards/stats-dark.svg">
-    <img src="assets/cards/stats-light.svg" alt="223 commits in the last 12 months, private work included; 20 of 20 pull requests merged; current streak 0 days (longest 11); 94,758 lines added and 11,820 removed; 41 active days in 12 repos. Updated 8 Dec 2026." width="100%">
+    <img src="assets/cards/stats-light.svg" alt="219 commits in the last 12 months, private work included; 20 of 20 pull requests merged; current streak 0 days (longest 11); 94,601 lines added and 11,811 removed; 40 active days in 12 repos. Updated 9 Dec 2026." width="100%">
   </picture>
 </p>
 <!-- /live:stats -->
@@ -102,33 +102,33 @@ These count my commits in private repos too, including the ones on Wakandi's own
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/cards/galaxy-dark.svg">
-    <img src="assets/cards/galaxy-light.svg" alt="A year of commits drawn as a spiral galaxy, one star per day. By month: Dec 4, Apr 1, Aug 11, Sept 71, Oct 19, Nov 117. Busiest month November with 117; best day 25 commits on 10 Sept 2026; current streak 0 days, longest 11." width="100%">
+    <img src="assets/cards/galaxy-light.svg" alt="A year of commits drawn as a spiral galaxy, one star per day. By month: Apr 1, Aug 11, Sept 71, Oct 19, Nov 117. Busiest month November with 117; best day 25 commits on 10 Sept 2026; current streak 0 days, longest 11." width="100%">
   </picture>
 </p>
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/cards/comet-dark.svg">
-    <img src="assets/cards/comet-light.svg" alt="The contribution grid for the last 12 months, with a comet that flies through it eating the 41 days I committed." width="100%">
+    <img src="assets/cards/comet-light.svg" alt="The contribution grid for the last 12 months, with a comet that flies through it eating the 40 days I committed." width="100%">
   </picture>
 </p>
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/cards/sources-dark.svg">
-    <img src="assets/cards/sources-light.svg" alt="Where my commits go: 178 to Wakandi (Jamii Connect, CRB Lookup, Jamii Studio, Waypoint) and 45 to personal and client projects." width="49%">
+    <img src="assets/cards/sources-light.svg" alt="Where my commits go: 178 to Wakandi (Jamii Connect, CRB Lookup, Jamii Studio, Waypoint) and 41 to personal and client projects." width="49%">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/cards/lines-dark.svg">
-    <img src="assets/cards/lines-light.svg" alt="Lines changed in the last 12 months: 94,758 added and 11,820 removed, leaving out 13 bulk commits." width="49%">
+    <img src="assets/cards/lines-light.svg" alt="Lines changed in the last 12 months: 94,601 added and 11,811 removed, leaving out 12 bulk commits." width="49%">
   </picture>
 </p>
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/cards/languages-dark.svg">
-    <img src="assets/cards/languages-light.svg" alt="Languages, weighted by my commits: TypeScript 66.9%, PLpgSQL 15.7%, Python 8.6%, JavaScript 4.1%, CSS 3.3%, HTML 1.4%." width="49%">
+    <img src="assets/cards/languages-light.svg" alt="Languages, weighted by my commits: TypeScript 68.6%, PLpgSQL 16.1%, Python 6.5%, JavaScript 4.2%, CSS 3.4%, HTML 1.1%." width="49%">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/cards/weekdays-dark.svg">
-    <img src="assets/cards/weekdays-light.svg" alt="Commits by weekday: Mon 50, Tue 48, Wed 31, Thu 52, Fri 28, Sat 4, Sun 10." width="49%">
+    <img src="assets/cards/weekdays-light.svg" alt="Commits by weekday: Mon 50, Tue 44, Wed 31, Thu 52, Fri 28, Sat 4, Sun 10." width="49%">
   </picture>
 </p>
 <!-- /live:year -->
