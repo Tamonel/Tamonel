@@ -7,7 +7,7 @@
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/cards/stats-dark.svg">
-    <img src="assets/cards/stats-light.svg" alt="227 commits in the last 12 months, private work included; 20 of 22 pull requests merged; current streak 0 days (longest 11); 95,772 lines added and 12,303 removed; 42 active days in 13 repos. Updated 20 Dec 2026." width="100%">
+    <img src="assets/cards/stats-light.svg" alt="227 commits in the last 12 months, private work included; 20 of 22 pull requests merged; current streak 0 days (longest 11); 95,772 lines added and 12,303 removed; 42 active days in 13 repos. Updated 21 Dec 2026." width="100%">
   </picture>
 </p>
 <!-- /live:stats -->
